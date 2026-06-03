@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: aqua;
+}
+
+main{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    margin: 150px;
+    justify-content: center ;
+    align-items: center;
+    padding: 150px;
+    border-radius: 15px;
+    background-color: rgba(230, 8, 250, 0.363);
+}
+
+main h1{
+    padding: 15px;
+}
+
+main label{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+main input{
+    width: 95%;
+    padding: 20px;
+    
+}
+
+#textCadastro{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 15px;
+  
+}
+
+main button{
+     padding: 15px;
+     margin-top: 40px;
+     border-radius: 15px;
+}
+
+main button:hover{
+    cursor: pointer;
+    color: red;
+}
+
+#usuariosCadastrados{
+    margin-top: 25px;
+}
+
+
